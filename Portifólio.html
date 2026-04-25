@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Roberto Azevedo de Sousa</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            transition: 0.3s;
+        }
+
+        /* MODO CLARO */
+        body.light {
+            background-color: #e5e7eb;
+            color: #1f2937;
+        }
+
+        body.light section {
+            background-color: #f9fafb;
+        }
+
+        /* CARDS NO MODO CLARO (COM CONTORNO) */
+        body.light article {
+            background-color: #ffffff;
+            border: 1px solid #d1d5db;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        body.light article:hover {
+            background-color: #e5e7eb;
+            border-color: #9ca3af;
+        }
+
+        header {
+            background-color: #020617;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #1e293b;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* PROJETOS */
+        #projetos {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        article {
+            flex: 1 1 250px;
+            background-color: #334155;
+            padding: 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+            background-color: #475569;
+        }
+
+        /* BOTÃO */
+        button {
+            padding: 10px;
+            background-color: #38bdf8;
+            border: none;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+
+        button:hover {
+            background-color: #0ea5e9;
+        }
+
+        /* BOTÃO NO MODO CLARO */
+        body.light button {
+            background-color: #3b82f6;
+        }
+
+        body.light button:hover {
+            background-color: #2563eb;
+        }
+
+        /* FORMULÁRIO */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        footer {
+            background-color: #020617;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 600px) {
+            nav ul li {
+                display: block;
+                margin: 10px 0;
+            }
+
+            #projetos {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>José Roberto Azevedo de Sousa</h1>
+        <p>Estudante da ETE Porto Digital</p>
+
+        <button onclick="toggleMode()">🌙 Alternar Tema</button>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>
+                Atualmente estudo numa rede de ensino integral técnica estadual,
+                cursando o ensino médio com o curso técnico de Desenvolvimento
+                de Sistemas.
+            </p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Conhecimento básico em programação</li>
+                <li>Informática básica</li>
+            </ul>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+
+            <article>
+                <h3>Projeto 1</h3>
+                <p>Em desenvolvimento.</p>
+            </article>
+
+            <article>
+                <h3>Projeto 2</h3>
+                <p>Em desenvolvimento.</p>
+            </article>
+
+            <article>
+                <h3>Projeto 3</h3>
+                <p>Em desenvolvimento.</p>
+            </article>
+
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <form onsubmit="validarFormulario(event)">
+                <input type="text" id="nome" placeholder="Seu nome">
+                <input type="email" id="email" placeholder="Seu email">
+                <textarea id="mensagem" placeholder="Sua mensagem"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 José Roberto Azevedo de Sousa</p>
+    </footer>
+
+    <script>
+        // SCROLL SUAVE
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener("click", function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute("href"))
+                    .scrollIntoView({ behavior: "smooth" });
+            });
+        });
+
+        // DARK MODE
+        function toggleMode() {
+            document.body.classList.toggle("light");
+        }
+
+        // VALIDAÇÃO DO FORMULÁRIO
+        function validarFormulario(event) {
+            event.preventDefault();
+
+            let nome = document.getElementById("nome").value;
+            let email = document.getElementById("email").value;
+            let mensagem = document.getElementById("mensagem").value;
+
+            if (nome === "" || email === "" || mensagem === "") {
+                alert("Preencha todos os campos!");
+            } else {
+                alert("Mensagem enviada com sucesso!");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
